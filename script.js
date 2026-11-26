@@ -19,7 +19,7 @@
   const INTERVAL = 6000;
 
   // Addresses that open the app view. A number picks a slide; "section" scrolls to that section.
-  const ROUTES = { '#app': 0, '#app-friends': 1, '#app-insights': 3, '#pregnancy': 'section', '#privacy-info': 'section', '#partner-side': 'section' };
+  const ROUTES = { '#app': 0, '#app-friends': 1, '#app-insights': 3, '#pregnancy': 'section', '#privacy-info': 'section', '#partner-side': 'section', '#events': 'section' };
 
   let current = 0;
   let timer = null;
