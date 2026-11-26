@@ -1,0 +1,28 @@
+<svg width="286" height="284" viewBox="0 0 286 284" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_183_2292" stroke="#90664A"/>
+<use xlink:href="#stroke0_183_2292" stroke="black"/>
+<path d="M129.028 65.8292C87.371 90.401 50.3893 85.0413 35.4505 65.3854C74.6784 44.8343 112.073 40.6338 129.028 65.8292Z" fill="#698866"/>
+<use xlink:href="#stroke1_183_2292" stroke="#567252"/>
+<use xlink:href="#stroke1_183_2292" stroke="black"/>
+<use xlink:href="#stroke2_183_2292" stroke="#A2B08A"/>
+<use xlink:href="#stroke2_183_2292" stroke="black"/>
+<path d="M125.774 88.9702C75.4567 79.0542 36.8242 111.935 35.1733 150.176C29.6728 199.228 71.8777 240.326 131.498 243.719C155.144 244.523 169.9 242.289 185.664 242.824C199.825 228.26 221.868 213.964 234.013 193.86C266.596 144.361 257.341 97.5434 221.185 73.0634C190.481 52.8718 151.666 63.8628 125.774 88.9702Z" fill="url(#paint0_linear_183_2292)"/>
+<use xlink:href="#stroke3_183_2292" stroke="#CF786C"/>
+<use xlink:href="#stroke3_183_2292" stroke="black"/>
+<path opacity="0.65" d="M58.2243 138.65C64.9157 114.258 93.8326 97.46 111.613 103.535C99.8812 114.078 87.7366 134.182 87.9193 156.072C84.665 179.213 63.0348 183.949 57.9943 170.1C53.9619 159.021 54.3746 149.461 58.2243 138.65Z" fill="#F8BF9B"/>
+<use xlink:href="#stroke4_183_2292" stroke="#BE6664"/>
+<use xlink:href="#stroke4_183_2292" stroke="black"/>
+<path d="M142.546 92.2753C134.434 123.458 144.927 141.595 163.303 160" stroke-width="2.32877" stroke-linecap="round" stroke="#F3AC91"/>
+<defs>
+<linearGradient id="paint0_linear_183_2292" x1="42.2774" y1="116.224" x2="238.719" y2="234.894" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F5B08E"/>
+<stop offset="0.55" stop-color="#EA8A7C"/>
+<stop offset="1" stop-color="#D76E69"/>
+</linearGradient>
+<path id="stroke0_183_2292" d="M129.21 87.7191C123.162 71.1007 127.011 60.2896 134.298 48.2274" stroke-width="6.9863" stroke-linecap="round"/>
+<path id="stroke1_183_2292" d="M129.028 65.8292C87.371 90.401 50.3893 85.0413 35.4505 65.3854C74.6784 44.8343 112.073 40.6338 129.028 65.8292Z" stroke-width="3"/>
+<path id="stroke2_183_2292" d="M52.2227 68.6902C74.8609 66.7238 95.0703 68.7782 116.7 64.0421" stroke-width="2.32877" stroke-linecap="round"/>
+<path id="stroke3_183_2292" d="M125.774 88.9702C75.4567 79.0542 36.8242 111.935 35.1733 150.176C29.6728 199.228 71.8777 240.326 131.498 243.719C155.144 244.523 169.9 242.289 185.664 242.824C199.825 228.26 221.868 213.964 234.013 193.86C266.596 144.361 257.341 97.5434 221.185 73.0634C190.481 52.8718 151.666 63.8628 125.774 88.9702Z" stroke-width="4"/>
+<path id="stroke4_183_2292" d="M131.227 93.2581C117.249 129.712 129.759 153.389 154.596 178.852C172.972 197.257 185.895 211.373 180.624 228.975" stroke-width="3.26027" stroke-linecap="round"/>
+</defs>
+</svg>

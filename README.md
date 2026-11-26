@@ -6,13 +6,15 @@ The marketing site for BLOOP, the free period tracker. Plain HTML and CSS, no bu
 
 | File | What it is |
 |---|---|
-| `index.html` | Landing page: hero with the falling-fruit bowl, free / download block, features, cycle phases, sharing, pregnancy, privacy, Copenhagen map, FAQ |
+| `index.html` | Landing page: hero with the falling-fruit bowl, pink "free" band, FAQ. "The app" swaps the copy for four auto-playing slides (one per fruit, with dots), then "And more…" and the pregnancy and privacy sections |
+| `script.js` | The only script: expand/collapse for "The app", slide timer, fruit clicks. No tracking or storage |
+| `roots.html` | Our roots: Copenhagen map (free products, shops and prices) |
 | `faq.html` | All common questions |
 | `privacy.html` | Privacy policy (**draft**, see the yellow placeholders) |
 | `contact.html` | Contact (**email still to be chosen**) |
-| `styles.css` | All styles. Colour tokens at the top mirror `lib/theme.dart` ("Fruit pastel") |
+| `styles.css` | All styles. Tokens at the top: the bold purple & pink palette, plus the app's "Fruit pastel" colours still used on inner pages |
 
-The design is the second "BLOOP · Website" version inside the "WEBSITE" frame on the "Fruit bowl redesign" page in Figma.
+The landing page follows "BLOOP · Bold purple & pink website" inside the "WEBSITE" frame on the "Fruit bowl redesign" page in Figma. Bold versions of the features, sharing and Copenhagen sections sit next to it and are not built yet.
 
 ## Preview
 
@@ -40,6 +42,5 @@ Search for `class="todo"`: every yellow placeholder must be filled in or removed
 
 ## Assets
 
-- `assets/fruit/*.svg`: fruit bowl illustration, exported from Figma.
-- `assets/bowl_cycle.png`: fruit bowl nav art, copied from the app's `assets/nav/`.
 - `assets/map-copenhagen.png`: map preview, exported from Figma (584 × 410, 1x only).
+- `assets/bold/*.svg`: outlined fruit bowl, shadow and pink-band figs for the landing page, exported from Figma.
