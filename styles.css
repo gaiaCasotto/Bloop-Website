@@ -320,26 +320,20 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   .slides.is-in .slides-viewport { animation: none; }
 }
 
-/* "And more…" strip under the slides (Figma "Frame 4"). Always one line: everything scales with the width. */
+/* "And more…" strip: the title on one line, the four buttons on the next. */
 .more { background: var(--violet-bg); }
-.more .wrap { display: flex; align-items: center; gap: clamp(10px, 2.2vw, 32px); flex-wrap: nowrap; min-height: clamp(96px, 14vw, 200px); padding: clamp(20px, 3vw, 40px) 0; }
-.more-title { flex: none; white-space: nowrap; font-size: clamp(20px, 4vw, 58px); line-height: 1.06; letter-spacing: -0.03em; color: var(--on-dark); margin-left: -0.15em; }
-.more-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: nowrap; justify-content: flex-end; gap: clamp(6px, 2vw, 28px); flex: 1 1 auto; min-width: 0; }
-.more-links li { flex: 1 1 0; max-width: 273px; min-width: 0; }
+.more .wrap { padding: clamp(28px, 4vw, 48px) 0; }
+.more-title { font-size: clamp(30px, 4vw, 58px); line-height: 1.06; letter-spacing: -0.03em; color: var(--on-dark); margin: 0 0 clamp(14px, 2vw, 24px) -0.04em; }
+.more-links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(8px, 1.8vw, 24px); }
 .more-links a, .more-links span {
-  display: grid; place-items: center; width: 100%; height: clamp(38px, 5vw, 72px); padding: 0 clamp(6px, 1vw, 16px);
-  border-radius: clamp(12px, 1.7vw, 24px); background: #FFF8FD; color: var(--night); text-decoration: none; white-space: nowrap;
-  font-size: clamp(13px, 2.8vw, 40px); font-weight: 700; letter-spacing: -0.03em;
+  display: grid; place-items: center; height: clamp(48px, 5vw, 72px); padding: 0 12px;
+  border-radius: clamp(14px, 1.7vw, 24px); background: #FFF8FD; color: var(--night); text-decoration: none; white-space: nowrap;
+  font-size: clamp(16px, 2.4vw, 36px); font-weight: 700; letter-spacing: -0.03em;
   transition: transform .15s ease, background .15s ease;
 }
 .more-links a:hover { background: #fff; transform: translateY(-2px); }
 .more-links span[aria-disabled] { opacity: .7; cursor: default; }
-@media (max-width: 360px) {
-  .more .wrap { gap: 8px; }
-  .more-title { font-size: 17px; }
-  .more-links { gap: 5px; }
-  .more-links a, .more-links span { font-size: 10.5px; padding: 0 3px; letter-spacing: -0.02em; border-radius: 10px; height: 34px; }
-}
+@media (max-width: 640px) { .more-links { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* "The app" view shows only the hero with the slides, "And more…" and the sections below it;
    the landing view shows the free band and the FAQ instead. */
@@ -368,6 +362,17 @@ body:not(.is-app) .app-extra { display: none; }
 .x-privacy .promise h3 { color: var(--night); }
 .x-privacy .promise p { color: var(--plum); }
 .x-privacy .textlink { color: var(--night); }
+
+.x-partner { background: var(--lilac-bg); }
+.partner-split { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(32px, 6vw, 96px); align-items: center; }
+.partner-points { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 12px; max-width: 560px; }
+.partner-points li { background: #FFF8FD; border-radius: 20px; padding: 16px 20px; font-size: 15px; line-height: 1.5; color: var(--plum); }
+.partner-points strong { display: block; color: var(--night); font-size: 17px; margin-bottom: 2px; }
+.partner-phone { width: auto; height: clamp(420px, 72svh, 600px); filter: drop-shadow(0 14px 24px rgba(48, 8, 79, .18)); }
+@media (max-width: 900px) {
+  .partner-split { grid-template-columns: minmax(0, 1fr); }
+  .partner-phone { height: auto; width: min(260px, 70%); justify-self: center; }
+}
 
 /* ---------- free band (home) ---------- */
 
