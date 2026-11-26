@@ -280,18 +280,11 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
 .s-peach .slide-card, .s-grapes .slide-card, .s-banana .slide-card { grid-template-columns: minmax(0, 1fr) auto; }
 .s-grapes .slide-phone { order: 2; }
 
-/* Map slide: compact text on top, then the whole map (never cropped), as large as the space allows. */
-.s-fig .slide-card {
-  background: var(--on-dark-muted); color: var(--night);
-  grid-template-rows: auto minmax(0, 1fr); align-items: stretch; gap: 16px; padding: clamp(24px, 2.4vw, 36px);
-}
-.s-fig .slide-text { max-width: none; }
-.s-fig .slide-text h2 { font-size: clamp(24px, min(2.2vw, 4.6svh), 34px); margin-bottom: 8px; }
-.s-fig .slide-text p { font-size: clamp(13px, min(1vw, 2.1svh), 15px); line-height: 1.45; }
+.s-fig .slide-card { background: var(--on-dark-muted); color: var(--night); grid-template-columns: minmax(0, 1fr) auto; }
+/* Narrow, taller text column so the phone sits at the right edge with room to spare. */
+.s-fig .slide-text { max-width: 330px; }
 .s-fig .slide-text p { color: var(--plum); }
-.s-fig .slide-text .slide-tag { color: var(--violet); margin-top: 8px; font-size: 14px; }
-.slide-map { min-height: 0; display: flex; align-items: flex-start; }
-.slide-map img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 20px; }
+.s-fig .slide-text .slide-tag { color: var(--violet); }
 
 @media (max-width: 1240px) { .hero { --bleed: 0px; } }
 
@@ -316,10 +309,8 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   .slides { position: static; }
   .slide-dots { padding-top: 2px; }
   .slides-viewport, .slides-track, .slide, .slide-card { height: auto; }
-  .slide-card, .s-peach .slide-card, .s-grapes .slide-card, .s-banana .slide-card { grid-template-columns: minmax(0, 1fr); padding: 28px 24px; }
+  .slide-card, .s-peach .slide-card, .s-grapes .slide-card, .s-fig .slide-card, .s-banana .slide-card { grid-template-columns: minmax(0, 1fr); padding: 28px 24px; }
   .slide-phone { height: auto; width: min(220px, 62%); justify-self: center; }
-  .s-fig .slide-card { grid-template-rows: none; }
-  .slide-map img { width: 100%; max-height: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
