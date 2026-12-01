@@ -8,7 +8,7 @@ The marketing site for BLOOP, the free period tracker. Plain HTML and CSS, no bu
 |---|---|
 | `index.html` | Landing page: hero with the falling-fruit bowl, pink "free" band, FAQ. "The app" swaps the copy for four auto-playing slides (one per fruit, with dots), then "And more…" and the pregnancy and privacy sections |
 | `script.js` | The only script: expand/collapse for "The app", slide timer, fruit clicks. No tracking or storage |
-| `roots.html` | Our roots: Copenhagen map (free products, shops and prices) |
+| `roots.html` | Our goals (nav label; the page is still the Copenhagen map): Copenhagen map (free products, shops and prices) |
 | `faq.html` | All common questions |
 | `privacy.html` | Privacy policy (**draft**, see the yellow placeholders) |
 | `contact.html` | Contact (**email still to be chosen**) |
