@@ -1,6 +1,6 @@
 # BLOOP website
 
-The marketing site for BLOOP, the free period tracker. Plain HTML and CSS, no build step, no JavaScript.
+The marketing site for BLOOP, the free period tracker. Plain HTML and CSS, no build step, two small scripts.
 
 ## Pages
 
@@ -12,6 +12,13 @@ The marketing site for BLOOP, the free period tracker. Plain HTML and CSS, no bu
 | `faq.html` | All common questions |
 | `privacy.html` | Privacy policy (**draft**, see the yellow placeholders) |
 | `contact.html` | Contact (**email still to be chosen**) |
+| `support.html` | Support: common problems, deleting your data and account (the App Store support URL and the Google Play account-deletion link), urgent help |
+| `404.html` | Shown by GitHub Pages for any missing address; uses absolute paths |
+| `first-visit.js` | Runs in `<head>`: lets the fruit fall only on the first landing of a visit |
+| `CNAME` | The custom domain for GitHub Pages: bloopperiodtracking.dk |
+| `.nojekyll` | Tells GitHub Pages to publish the files as they are, including `.well-known/` |
+| `.well-known/security.txt` | Where to report security problems |
+| `robots.txt`, `sitemap.xml` | For search engines, on bloopperiodtracking.dk |
 | `styles.css` | All styles. Tokens at the top: the bold purple & pink palette, plus the app's "Fruit pastel" colours still used on inner pages |
 
 The landing page follows "BLOOP · Bold purple & pink website" inside the "WEBSITE" frame on the "Fruit bowl redesign" page in Figma. Bold versions of the features, sharing and Copenhagen sections sit next to it and are not built yet.
@@ -29,15 +36,15 @@ python3 -m http.server 8000   # then open http://localhost:8000
 
 Search for `class="todo"`: every yellow placeholder must be filled in or removed.
 
-- Contact email (contact page and privacy policy).
+- Contact email: info@bloopperiodtracking.dk is on the contact, support and privacy pages and in `.well-known/security.txt` (renew its Expires date each year). The mailbox must exist before launch.
 - Data controller name and address, legal basis and retention periods (privacy policy).
-- Hosting provider name (privacy policy, "This website").
 - Remove the "Draft" note on the privacy policy once it has been reviewed.
 - Swap the "Coming soon" store pills for real App Store and Google Play links.
 
 ## Privacy rules for this site
 
 - No trackers, no analytics, no cookies, no third-party scripts or fonts.
+- No inline `<script>` or `style="…"`: the content security policy `<meta>` at the top of every page blocks them. Every new page needs that `<meta>` too. Put code in a `.js` file and styles in `styles.css`.
 - Never copy keys or secrets from the app (Supabase or anything else) into this folder.
 
 ## Assets

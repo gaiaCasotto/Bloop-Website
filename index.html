@@ -3,18 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>BLOOP · A free period tracker, made in Copenhagen</title>
-  <meta name="description" content="BLOOP is a free period tracker for iPhone and Android. Your cycle data stays on your phone. No trackers, no paid tier. Made in Copenhagen.">
+  <meta name="description" content="BLOOP is a free period tracker for iPhone and Android. Your period logs stay on your phone. No trackers, no paid tier. Made in Copenhagen.">
   <meta name="theme-color" content="#30084F">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <script>
-    // Let the fruit fall only on the first landing of a visit; afterwards the bowl is already full.
-    try {
-      if (sessionStorage.getItem('bloop-fruit-fell') || location.hash === '#app') document.documentElement.classList.add('no-drop');
-      sessionStorage.setItem('bloop-fruit-fell', '1');
-    } catch (e) {}
-  </script>
+  <script src="first-visit.js"></script>
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
@@ -42,7 +38,6 @@
     <div class="wrap">
       <div class="hero-left">
         <div class="hero-copy">
-          <p class="eyebrow">Period tracking, with a little more feeling</p>
           <h1 class="display">Made by girls<br>for the girls.</h1>
           <p class="lead">The period tracking app that doesn’t ask you to pay for basic insights and for the information to understand your period.</p>
           <a class="btn" href="#download">Get <span class="bloop-name">bloop</span> for free <span aria-hidden="true">↗</span></a>
@@ -148,7 +143,6 @@
   <section class="section app-extra x-pregnancy" id="pregnancy">
     <div class="wrap split">
       <div>
-        <p class="eyebrow">A positive test, your way</p>
         <h2 class="h2">We never assume<br>what you want.</h2>
         <p class="lead-sm">If you log a positive pregnancy test, <span class="bloop-name">bloop</span> asks how you’d like to go on. There’s no wrong answer.</p>
         <p class="small note">Pregnancy details stay private unless you turn sharing on.</p>
@@ -170,9 +164,8 @@
   <section class="section app-extra x-privacy" id="privacy-info">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Private by default</p>
         <h2 class="h2">Your body. Your data.</h2>
-        <p class="lead-sm">Your cycle is personal. <span class="bloop-name">bloop</span> keeps it on your phone, and you decide what leaves it.</p>
+        <p class="lead-sm">Your cycle is personal. Your logs stay on your phone, and you decide what leaves it.</p>
       </div>
       <div class="promises">
         <div class="promise">
@@ -195,6 +188,11 @@
           <h3>Your location stays with you</h3>
           <p>Distances on the map are worked out on your phone. We never learn where you are.</p>
         </div>
+        <div class="promise promise-wide">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+          <h3>A new phone, the same predictions</h3>
+          <p><span class="bloop-name">bloop</span> can save your cycle pattern to your account: how long your cycles and periods usually last. No dates, logs or notes. It’s end-to-end encrypted with a key kept in your iCloud Keychain or Google account, so we can’t read it. Log back in after a reinstall or on a new phone, iPhone to iPhone or Android to Android, and your predictions carry on. You can turn it off in Settings.</p>
+        </div>
       </div>
       <p class="promise-foot"><a class="textlink" href="privacy.html">Read our privacy policy <span aria-hidden="true">↗</span></a></p>
     </div>
@@ -204,8 +202,7 @@
   <section class="section app-extra x-partner" id="partner-side">
     <div class="wrap partner-split">
       <div>
-        <p class="eyebrow">The partner side</p>
-        <h2 class="h2">Let them in,<br>on your terms.</h2>
+        <h2 class="h2">Partner Sharing</h2>
         <p class="lead-sm">Share your cycle with a partner and they get their own simple view in <span class="bloop-name">bloop</span>: which phase you’re in, what you’ve logged, and small ways to help.</p>
         <ul class="partner-points">
           <li><strong>You choose what they see.</strong> Period dates, ovulation and fertile window, the symptoms you log, your mood and tips for your partner each have their own switch.</li>
@@ -224,7 +221,6 @@
   <section class="section app-extra x-events" id="events">
     <div class="wrap">
       <div class="events-head">
-        <p class="eyebrow">Events</p>
         <h2 class="h2">Together, we can<br>do more.</h2>
         <p class="lead-sm">In collaboration with our sponsors, <span class="bloop-name">bloop</span> wants to build a community that raises money for causes that matter.</p>
       </div>
@@ -269,7 +265,6 @@
         <img class="fig-b" src="assets/bold/fig-b.svg" alt="">
       </div>
       <div>
-        <p class="eyebrow">All the care. None of the cost.</p>
         <h2 class="band-title">Period products shouldn’t cost a thing.</h2>
         <p class="band-sub">Your cycle companion. Completely free. Coming soon to iPhone and Android.</p>
       </div>
@@ -280,7 +275,6 @@
   <section class="section faq-home" id="faq">
     <div class="wrap split faq-split">
       <div>
-        <p class="eyebrow">Let’s clear a few things up</p>
         <h2 class="h2">A few good<br>questions.</h2>
         <p class="lead-sm">Getting to know <span class="bloop-name">bloop</span>?<br>Start here.</p>
         <a class="textlink" href="faq.html">See all questions <span aria-hidden="true">↗</span></a>
@@ -296,7 +290,7 @@
         </details>
         <details>
           <summary><span class="q">Where is my data stored?</span></summary>
-          <div class="answer"><p>Your cycle data is saved on your phone. Only what’s needed to connect you with others goes through our servers in the EU: the name you choose, your friends, your chats and the places you add to the map. <a href="privacy.html">More in our privacy policy.</a></p></div>
+          <div class="answer"><p>Your period logs, symptoms, moods and notes are saved on your phone only. Our servers in the EU keep what’s needed to connect you with others: the name you choose, your friends, your chats and the places you add to the map. If you keep “Save my cycle pattern” on, they also keep an encrypted copy of your cycle averages that only your phone can open. <a href="privacy.html">More in our privacy policy.</a></p></div>
         </details>
         <details>
           <summary><span class="q">Can I use <span class="bloop-name">bloop</span> with friends?</span></summary>
@@ -342,6 +336,7 @@
       <div>
         <h2>The small print</h2>
         <ul>
+          <li><a href="support.html">Support</a></li>
           <li><a href="privacy.html">Privacy policy</a></li>
         </ul>
       </div>

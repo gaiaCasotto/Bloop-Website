@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Common questions · BLOOP</title>
   <meta name="description" content="Answers to common questions about BLOOP, the free period tracker made in Copenhagen.">
   <meta name="theme-color" content="#30084F">
@@ -28,9 +30,8 @@
 
 <main id="main" class="wrap">
   <div class="page-hero">
-    <p class="eyebrow">Let’s clear a few things up</p>
     <h1 class="h2">Common questions</h1>
-    <p class="lead">Getting to know <span class="bloop-name">bloop</span>? Start here. If your question isn’t here, <a href="contact.html" style="color:var(--pink)">get in touch</a>.</p>
+    <p class="lead">Getting to know <span class="bloop-name">bloop</span>? Start here. If your question isn’t here, <a href="support.html">visit Support</a>.</p>
   </div>
 
   <div class="prose">
@@ -80,6 +81,10 @@
         <summary><span class="q">What happens if I log a positive pregnancy test?</span></summary>
         <div class="answer"><p><span class="bloop-name">bloop</span> never assumes what you want. You choose between “Ready to be a parent!”, with a due date and week-by-week info, and “Other options and support”, with information about abortion and adoption in Denmark, clinics, and someone to talk to. Your pregnancy details stay private unless you turn sharing on.</p></div>
       </details>
+      <details>
+        <summary><span class="q">What if a pregnancy ends?</span></summary>
+        <div class="answer"><p>You can record that a pregnancy ended, whether through an abortion, a pregnancy loss or a birth. <span class="bloop-name">bloop</span> uses it to restart your cycle predictions and shows you private aftercare information.</p><p>This stays on your phone only. It’s never shared with partners or friends and never saved to your account. The aftercare page removes itself after 8 weeks. After that, only the date stays on your phone, so predictions can skip the pregnancy.</p></div>
+      </details>
     </div>
 
     <h2>Friends and partners</h2>
@@ -110,7 +115,15 @@
     <div class="faq">
       <details>
         <summary><span class="q">Where is my data stored?</span></summary>
-        <div class="answer"><p>Your cycle data is saved on your phone. Only what’s needed to connect you with others goes through our servers in the EU: the name you choose, your friends, your chats and the places you add to the map.</p><p><a href="privacy.html">Read the privacy policy</a> for the details.</p></div>
+        <div class="answer"><p>Your period logs, symptoms, moods and notes are saved on your phone only. Our servers in the EU keep what’s needed to connect you with others: the name you choose, your friends, your chats and the places you add to the map.</p><p>If you keep “Save my cycle pattern” on, our servers also keep an encrypted copy of your cycle averages, which we can’t read.</p><p><a href="privacy.html">Read the privacy policy</a> for the details.</p></div>
+      </details>
+      <details>
+        <summary><span class="q">What happens if I get a new phone or reinstall <span class="bloop-name">bloop</span>?</span></summary>
+        <div class="answer"><p>Log in with your email and your profile, friends and partner come back. If “Save my cycle pattern” is on, your predictions are as accurate as before too. <span class="bloop-name">bloop</span> only asks when your last period started.</p><p>Your cycle pattern is what <span class="bloop-name">bloop</span> has learned about your cycle: your typical cycle length, period length and, once it’s learned, luteal phase length (ovulation to period). It has no dates, symptoms, moods, notes or test results, and nothing about pregnancy or birth control. Your logged days, symptoms and notes stay on your old phone.</p><ul><li><strong>iPhone:</strong> works on any iPhone signed in to the same Apple ID.</li><li><strong>Android:</strong> works after a reinstall on the same phone, or on a new phone restored from the same Google account’s backup.</li><li><strong>Switching between iPhone and Android:</strong> your pattern can’t move across. <span class="bloop-name">bloop</span> explains this and asks for your cycle lengths instead.</li></ul></div>
+      </details>
+      <details>
+        <summary><span class="q">How is my cycle pattern protected?</span></summary>
+        <div class="answer"><p>It’s end-to-end encrypted on your phone with a random key that never reaches our servers. The key is kept in your phone’s own synced keychain: iCloud Keychain on iPhone, which Apple end-to-end encrypts, and Google Block Store on Android, which is end-to-end encrypted when your phone has a screen lock.</p><p>Our server only stores the encrypted copy, which only your account can access and which we can’t read. It’s only saved once you’ve confirmed your email, and only updated when what <span class="bloop-name">bloop</span> has learned changes. Turn off “Save my cycle pattern” in Settings and the saved copy is deleted from our server straight away. It’s also deleted with your account.</p></div>
       </details>
       <details>
         <summary><span class="q">Does <span class="bloop-name">bloop</span> know where I am?</span></summary>
@@ -154,6 +167,7 @@
       <div>
         <h2>The small print</h2>
         <ul>
+          <li><a href="support.html">Support</a></li>
           <li><a href="privacy.html">Privacy policy</a></li>
         </ul>
       </div>

@@ -1,0 +1,4 @@
+Contact: mailto:info@bloopperiodtracking.dk
+Expires: 2027-12-27T00:00:00.000Z
+Preferred-Languages: en, da
+Canonical: https://bloopperiodtracking.dk/.well-known/security.txt

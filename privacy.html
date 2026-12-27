@@ -3,8 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Privacy policy · BLOOP</title>
-  <meta name="description" content="How BLOOP handles your data: your cycle stays on your phone, and your data is never sold.">
+  <meta name="description" content="How BLOOP handles your data: your period logs stay on your phone, and your data is never sold.">
   <meta name="theme-color" content="#30084F">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -28,38 +30,51 @@
 
 <main id="main" class="wrap">
   <div class="page-hero">
-    <p class="eyebrow">The small print, in plain words</p>
     <h1 class="h2">Privacy policy</h1>
     <p class="lead">Your cycle is personal. Here’s exactly what <span class="bloop-name">bloop</span> keeps on your phone, what goes through our servers, and why.</p>
     <!-- DRAFT: remove this note once Gaia (and ideally someone who knows GDPR) has checked the text. -->
-    <p class="draft-note"><strong>Draft.</strong> This policy describes the app as it works today and will be reviewed before <span class="bloop-name">bloop</span> is released. Last updated <time datetime="2026-11-26">26 November 2026</time>.</p>
+    <p class="draft-note"><strong>Draft.</strong> This policy describes the app as it works today and will be reviewed before <span class="bloop-name">bloop</span> is released. Last updated <time datetime="2026-12-21">21 December 2026</time>.</p>
   </div>
 
   <div class="prose">
     <div class="box sage">
-      <p><strong>The short version.</strong> Your periods, symptoms, moods and pregnancy details stay on your phone. We only keep what’s needed to connect you with friends and to run the shared map. <span class="bloop-name">bloop</span> has no analytics trackers, and we never sell your data.</p>
+      <p><strong>The short version.</strong> Your periods, symptoms, moods, notes and pregnancy details stay on your phone. We keep what’s needed to connect you with friends and to run the shared map. If you allow it, we also keep an encrypted copy of your cycle averages that only your phone can open. <span class="bloop-name">bloop</span> has no analytics trackers, and we never sell your data.</p>
     </div>
 
     <h2>Who we are</h2>
-    <p><span class="bloop-name">bloop</span> is a free period tracker made in Copenhagen, Denmark. The data controller is <span class="todo">[name and address of the data controller]</span>. You can reach us at <span class="todo">[contact email]</span>.</p>
+    <p><span class="bloop-name">bloop</span> is a free period tracker made in Copenhagen, Denmark. The data controller is <span class="todo">[name and address of the data controller]</span>. You can reach us at <a href="mailto:info@bloopperiodtracking.dk">info@bloopperiodtracking.dk</a>.</p>
 
     <h2>What stays on your phone</h2>
     <p>These are saved only on your phone. We can’t see them.</p>
     <ul>
       <li>Your periods, flow, discharge, symptoms, mood and notes.</li>
       <li>Pregnancy tests, and pregnancy details if you use pregnancy mode.</li>
+      <li>If you record that a pregnancy ended, whether through an abortion, a pregnancy loss or a birth: the date and the aftercare information. The aftercare page removes itself after 8 weeks, and only the date stays. This is never shared with partners or friends and never saved to your account.</li>
       <li>Your predictions and cycle phases, which are worked out on your phone.</li>
-      <li>The email address you type at sign-up. Today it isn’t sent anywhere.</li>
     </ul>
     <p>If you delete the app, or use <em>Reset app</em> in Settings, this data is removed from your phone.</p>
 
     <h2>What goes through our servers</h2>
-    <p>Some features need a server so people can find each other. We use Supabase, with servers in the EU. When you open <span class="bloop-name">bloop</span> for the first time, it creates an account for you, identified by a random ID rather than your name or email.</p>
+    <p>Some features need a server so people can find each other. We use Supabase, with servers in the EU. When you open <span class="bloop-name">bloop</span> for the first time, it creates an account for you, identified by a random ID. If you confirm your email address, you can log back in to that account after a reinstall or on a new phone.</p>
     <h3>Friends and partners</h3>
     <ul>
       <li>The name you choose to show to friends.</li>
       <li>Your friend code and partner code.</li>
       <li>Friend requests, and your list of friends.</li>
+    </ul>
+    <h3>Your cycle pattern</h3>
+    <p>If “Save my cycle pattern” is on in Settings, we keep an end-to-end encrypted copy of what <span class="bloop-name">bloop</span> has learned about your cycle, so your predictions come back after a reinstall or on a new phone. It contains only:</p>
+    <ul>
+      <li>Your typical cycle length, how much it usually varies, and how many cycles that estimate is based on.</li>
+      <li>Your typical luteal phase length (ovulation to period), with the same three numbers. This is only included once it has been learned from discharge you logged.</li>
+      <li>Your typical period length in days.</li>
+    </ul>
+    <p>It contains no dates of any kind, no symptoms, moods, notes, flow, discharge or test results, nothing about pregnancy, abortion or pregnancy loss, and no diagnoses or birth control.</p>
+    <p>It’s encrypted on your phone with AES-256-GCM and a random 256-bit key, and the encryption is tied to your account. The key never reaches our servers. It’s kept in your phone’s synced keychain: iCloud Keychain on iPhone, which Apple end-to-end encrypts, and Google Block Store on Android, which is end-to-end encrypted when your phone has a screen lock. Our server stores only the encrypted copy, one per account, which only your account can access and we can’t read.</p>
+    <p>It’s only saved once you’ve confirmed your email, and only updated when what <span class="bloop-name">bloop</span> has learned changes. It’s on by default. If you turn it off, the saved copy is deleted from our server straight away. It’s also deleted with your account. It can’t move between iPhone and Android.</p>
+    <h3>Your account</h3>
+    <ul>
+      <li>Your email address, once you confirm it, so you can log back in.</li>
     </ul>
     <h3>Chat</h3>
     <ul>
@@ -96,14 +111,14 @@
     <p>Under the GDPR, we process the data on our servers to give you the features you ask for, like chatting with friends and adding places to the map. <span class="todo">[Legal basis to be confirmed, for example contract or consent, including for health data if partner sharing moves to the server.]</span></p>
 
     <h2>How long we keep it</h2>
-    <p>We keep your server data while you use <span class="bloop-name">bloop</span>. If you remove a friend, your connection and your chat with them are deleted from the server. <span class="todo">[Retention periods to be confirmed.]</span></p>
+    <p>We keep your server data while you use <span class="bloop-name">bloop</span>. Your saved cycle pattern is deleted as soon as you turn “Save my cycle pattern” off. If you remove a friend, your connection and your chat with them are deleted from the server. <span class="todo">[Retention periods to be confirmed.]</span></p>
 
     <h2>Your rights</h2>
-    <p>You can ask us for a copy of your data, to correct it, or to delete it. Write to <span class="todo">[contact email]</span> and include your friend code so we can find your account. Deleting the app doesn’t delete your server account on its own, so please write to us if you want that.</p>
+    <p>You can ask us for a copy of your data, to correct it, or to delete it. Write to <a href="mailto:info@bloopperiodtracking.dk">info@bloopperiodtracking.dk</a> and include your friend code so we can find your account. Deleting the app doesn’t delete your server account on its own, so please write to us if you want that.</p>
     <p>If you’re unhappy with how we handle your data, you can complain to the Danish Data Protection Agency, <a href="https://www.datatilsynet.dk">Datatilsynet</a>.</p>
 
     <h2>This website</h2>
-    <p>This website has no cookies, no analytics and no third-party scripts or fonts. Our hosting provider may keep standard server logs, such as IP addresses, for security. <span class="todo">[Name the hosting provider once chosen.]</span></p>
+    <p>This website has no cookies, no analytics and no third-party scripts or fonts. It’s hosted on GitHub Pages, run by GitHub. Like any host, GitHub may keep standard server logs, such as IP addresses, for security.</p>
 
     <h2>Changes</h2>
     <p>If we change how <span class="bloop-name">bloop</span> uses your data, we’ll update this page and the date at the top. For bigger changes, we’ll tell you in the app.</p>
@@ -136,6 +151,7 @@
       <div>
         <h2>The small print</h2>
         <ul>
+          <li><a href="support.html">Support</a></li>
           <li><a href="privacy.html">Privacy policy</a></li>
         </ul>
       </div>
