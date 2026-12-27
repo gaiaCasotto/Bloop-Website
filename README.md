@@ -49,5 +49,7 @@ Search for `class="todo"`: every yellow placeholder must be filled in or removed
 
 ## Assets
 
+- `assets/og-image.png`: the 1200 × 630 picture shown when a link to the site is shared (logo, tagline, fruit bowl).
+- `assets/apple-touch-icon.png`: 180 × 180 home-screen icon (the peach on lilac).
 - `assets/map-copenhagen.png`: map preview, exported from Figma (584 × 410, 1x only).
 - `assets/bold/*.svg`: outlined fruit bowl, shadow and pink-band figs for the landing page, exported from Figma.
