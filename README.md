@@ -19,7 +19,7 @@ The marketing site for BLOOP, the free period tracker. Plain HTML and CSS, no bu
 | `.nojekyll` | Tells GitHub Pages to publish the files as they are, including `.well-known/` |
 | `.well-known/security.txt` | Where to report security problems |
 | `robots.txt`, `sitemap.xml` | For search engines, on bloopperiodtracking.dk |
-| `styles.css` | All styles. Tokens at the top: the bold purple & pink palette, plus the app's "Fruit pastel" colours still used on inner pages |
+| `styles.css` | All styles. Tokens at the top: the bold purple & pink palette, on every page |
 
 The landing page follows "BLOOP · Bold purple & pink website" inside the "WEBSITE" frame on the "Fruit bowl redesign" page in Figma. Bold versions of the features, sharing and Copenhagen sections sit next to it and are not built yet.
 

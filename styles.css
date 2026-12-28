@@ -1,19 +1,21 @@
-/* Bloop website — "Fruit pastel" tokens, mirrored from lib/theme.dart and the Figma
-   "Cycle / Calm variations" variables. No external fonts, scripts or trackers. */
+/* Bloop website — bold purple & pink palette from the Figma "BLOOP · Bold purple & pink website".
+   No external fonts, scripts or trackers. */
 
 :root {
-  --bg: #F7F1E8;
-  --surface: #FFFCF7;
-  --label: #4E3D47;
-  --secondary: #7F6E75;
-  --separator: #E9DBD2;
-  --chevron: #CBBCB8;
-  --pink: #A56865;
-  --pink-soft: #F6DCD3;
-  --purple: #74617E;
-  --purple-soft: #DED0E6;
-  --blue: #65775D;      /* sage */
-  --blue-soft: #E6ECDC;
+  /* Surface and text roles used by the inner pages (FAQ, privacy, support, contact).
+     The names come from the old "Fruit pastel" palette; the values are now the bold palette. */
+  --bg: #F9EAFF;           /* lilac page background */
+  --surface: #FFF8FD;      /* cards */
+  --label: #30084F;        /* night: headings and body text */
+  --secondary: #6C3B7F;    /* plum: secondary text */
+  --separator: #DFBCEB;    /* lilac line */
+  --chevron: #B78FCB;
+  --pink: #6815D7;         /* violet: links */
+  --pink-soft: #FFE0F1;
+  --purple: #6C3B7F;
+  --purple-soft: #EEDBFF;
+  --blue: #6815D7;
+  --blue-soft: #EEDBFF;
 
   /* Bold purple & pink palette (Figma "BLOOP · Bold purple & pink website") */
   --night: #30084F;        /* nav, footer, buttons, headings */
@@ -94,7 +96,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; }
   font-size: 17px; font-weight: 600; text-decoration: none; white-space: nowrap;
   transition: transform .15s ease, background .15s ease;
 }
-.btn:hover { background: #3f313a; transform: translateY(-1px); }
+.btn:hover { background: #4B1873; transform: translateY(-1px); }
 .btn.ghost { background: var(--surface); color: var(--label); }
 .btn.ghost:hover { background: #fff; }
 
@@ -606,31 +608,6 @@ body:not(.is-app) .app-extra { display: none; }
 
 /* ---------- map ---------- */
 
-.map-views { list-style: none; padding: 0; margin: 0 0 32px; display: grid; gap: 14px; }
-.map-views li { display: flex; gap: 14px; align-items: flex-start; }
-.map-views .pin {
-  width: 34px; height: 34px; border-radius: 50%; flex: none; display: grid; place-items: center;
-  color: var(--surface); box-shadow: 0 0 0 3px var(--surface);
-}
-.map-views .pin.rose { background: var(--pink); }
-.map-views .pin.sage { background: var(--blue); }
-.map-views .pin svg { width: 18px; height: 18px; }
-.map-views strong { display: block; font-size: 17px; font-weight: 600; }
-.map-views span { font-size: 15px; color: var(--secondary); }
-.map-frame { position: relative; border-radius: 30px; overflow: hidden; background: var(--bg); aspect-ratio: 584 / 398; }
-.map-frame img { width: 100%; height: 100%; object-fit: cover; object-position: bottom; }
-.map-card {
-  position: absolute; left: 24px; bottom: 24px; background: var(--surface); border-radius: 18px;
-  padding: 13px 20px; max-width: calc(100% - 48px); box-shadow: var(--shadow-soft);
-}
-.map-card strong { display: block; font-size: 18px; font-weight: 600; }
-.map-card span { font-size: 13px; color: var(--secondary); }
-@media (max-width: 560px) {
-  .map-card { left: 12px; bottom: 12px; padding: 10px 14px; border-radius: 14px; }
-  .map-card strong { font-size: 15px; }
-  .map-card span { font-size: 12px; }
-}
-.tagline-sage { font-size: 17px; font-weight: 600; color: var(--blue); }
 
 /* ---------- FAQ ---------- */
 
@@ -713,3 +690,71 @@ body:not(.is-app) .app-extra { display: none; }
 /* A promise card that spans the whole row (the cycle pattern card under the four privacy promises). */
 .promise-wide { grid-column: 1 / -1; }
 .promise-wide p { max-width: 72ch; }
+
+/* ---------- Our goals ---------- */
+
+.goals { background: var(--lilac-bg); color: var(--night); }
+.goals .page-hero .h2 { color: var(--night); }
+.goals .page-hero .lead { color: var(--plum); }
+
+/* Four cards that link down to their sections. On hover or keyboard focus a card lifts and gives a small wiggle. */
+.goal-cards {
+  list-style: none; margin: 0 0 clamp(64px, 8vw, 104px); padding: 0;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px;
+}
+.goal-card {
+  position: relative; display: flex; flex-direction: column; justify-content: flex-end; height: 100%;
+  min-height: 340px; padding: 28px; border-radius: var(--radius-card);
+  color: var(--on-dark); text-decoration: none;
+  box-shadow: 0 4px 10px rgba(48, 8, 79, 0.06);
+  transition: translate .45s cubic-bezier(.22, 1, .36, 1), scale .45s cubic-bezier(.22, 1, .36, 1), box-shadow .45s cubic-bezier(.22, 1, .36, 1);
+}
+.goal-card h2 { font-size: clamp(23px, 2vw, 27px); line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+.goal-card p { font-size: 16px; line-height: 1.45; margin-top: 10px; opacity: .92; }
+.goal-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; font-size: 16px; font-weight: 600; }
+.goal-more svg { width: 18px; height: 18px; }
+.goal-fruit { position: absolute; top: 24px; right: 24px; width: auto; height: 96px; }
+.g-free   { background: var(--hot-pink); color: var(--night); }
+.g-body   { background: var(--violet); }
+.g-help   { background: var(--magenta); }
+.g-health { background: var(--night); }
+.goal-card:hover, .goal-card:focus-visible {
+  translate: 0 -10px; scale: 1.02;
+  box-shadow: 0 24px 40px rgba(48, 8, 79, 0.22);
+  animation: goal-wiggle .7s ease-out;
+}
+.goal-card:focus-visible { outline-color: var(--night); outline-offset: 4px; border-radius: var(--radius-card); }
+@keyframes goal-wiggle {
+  0%, 100% { rotate: 0deg; }
+  20% { rotate: -1.6deg; }
+  45% { rotate: 1.3deg; }
+  70% { rotate: -0.6deg; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .goal-card { transition: box-shadow .2s ease; }
+  .goal-card:hover, .goal-card:focus-visible { translate: none; scale: none; animation: none; }
+}
+@media (max-width: 1100px) { .goal-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .goal-card { min-height: 280px; } }
+@media (max-width: 600px)  { .goal-cards { grid-template-columns: minmax(0, 1fr); } .goal-card { min-height: 240px; } .goal-fruit { height: 80px; } }
+
+.goal-section { padding: clamp(64px, 8vw, 104px) 0; background: #FFF8FD; scroll-margin-top: 72px; }
+.goal-section.alt { background: var(--on-dark-muted); }
+.goal-section .h2 { color: var(--night); text-wrap: balance; }
+.goal-section .lead-sm { color: var(--plum); margin-top: 20px; max-width: 46ch; }
+.goal-section h3 { font-size: 19px; color: var(--night); margin: 36px 0 14px; }
+.goal-split { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+.goal-text { max-width: 760px; }
+.goal-how { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; max-width: 58ch; }
+.goal-how li { position: relative; padding-left: 26px; color: var(--plum); font-size: 17px; line-height: 1.55; }
+.goal-how li::before { content: ""; position: absolute; left: 4px; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: var(--violet); }
+.goal-how .soon-label { color: var(--violet); }
+.goal-phone { width: min(280px, 100%); height: auto; justify-self: center; filter: drop-shadow(0 22px 36px rgba(48, 8, 79, 0.18)); }
+.goal-map { width: 100%; height: auto; border-radius: 30px; }
+.goal-causes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 32px; max-width: 900px; }
+.goal-causes li { color: var(--night); font-size: 17px; font-weight: 600; padding: 14px 0; border-top: 1px solid var(--lilac-line); }
+@media (max-width: 900px) {
+  .goal-split { grid-template-columns: minmax(0, 1fr); }
+  .goal-phone { width: min(240px, 70%); }
+  .goal-causes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) { .goal-causes { grid-template-columns: minmax(0, 1fr); } }
